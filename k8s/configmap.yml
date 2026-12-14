@@ -4,4 +4,7 @@ metadata:
   name: webservice-config
   namespace: user-negotiations-info
 data:
-  config.json: paste_here_the_adapted_config_json_for_the_web_service_found_in_src
+  config.json: |
+    {
+    "negotiator_url": "<negotiator url>"
+    }
